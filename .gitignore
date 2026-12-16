@@ -1,0 +1,19 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+*.local
+*.tsbuildinfo
+
+# Android / Gradle generated artifacts
+android/.gradle/
+android/build/
+android/app/build/
+android/app/src/main/assets/public/
+android/local.properties
+android/.idea/
+*.iml
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/

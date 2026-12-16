@@ -1,0 +1,1562 @@
+[
+  {
+    "id": "g_n3_001",
+    "level": "N3",
+    "pattern": "〜わけではない",
+    "connection": "普通形・な形容词な・名词の/である＋わけではない",
+    "meaning": "并不是……；并非……",
+    "example": {
+      "jp": "嫌いなわけではないが、今は食べたくない。",
+      "kana": "きらいなわけではないが、いまはたべたくない。",
+      "romaji": "Kirai na wake de wa nai ga, ima wa tabetakunai.",
+      "zh": "并不是讨厌，只是现在不想吃。"
+    }
+  },
+  {
+    "id": "g_n3_002",
+    "level": "N3",
+    "pattern": "〜わけにはいかない",
+    "connection": "动词辞书形＋わけにはいかない",
+    "meaning": "不能……；于情于理不能……",
+    "example": {
+      "jp": "明日は大切な会議があるので、休むわけにはいかない。",
+      "kana": "あしたはたいせつなかいぎがあるので、やすむわけにはいかない。",
+      "romaji": "Ashita wa taisetsu na kaigi ga aru node, yasumu wake ni wa ikanai.",
+      "zh": "明天有重要会议，不能请假。"
+    }
+  },
+  {
+    "id": "g_n3_003",
+    "level": "N3",
+    "pattern": "〜わけがない",
+    "connection": "普通形・な形容词な・名词の/である＋わけがない",
+    "meaning": "不可能……；绝不会……",
+    "example": {
+      "jp": "あんなに練習したのだから、失敗するわけがない。",
+      "kana": "あんなにれんしゅうしたのだから、しっぱいするわけがない。",
+      "romaji": "Anna ni renshuu shita no dakara, shippai suru wake ga nai.",
+      "zh": "练习了那么多，不可能失败的。"
+    }
+  },
+  {
+    "id": "g_n3_004",
+    "level": "N3",
+    "pattern": "〜はずがない",
+    "connection": "普通形・な形容词な・名词の＋はずがない",
+    "meaning": "按理不可能……；绝不会……",
+    "example": {
+      "jp": "鍵をかけたから、誰かが入るはずがない。",
+      "kana": "かぎをかけたから、だれかがはいるはずがない。",
+      "romaji": "Kagi wo kaketa kara, dareka ga hairu hazu ga nai.",
+      "zh": "已经锁门了，不可能有人进来。"
+    }
+  },
+  {
+    "id": "g_n3_005",
+    "level": "N3",
+    "pattern": "〜とは限らない",
+    "connection": "普通形＋とは限らない",
+    "meaning": "未必……；不一定……",
+    "example": {
+      "jp": "高いものがいつも良いとは限らない。",
+      "kana": "たかいものがいつもよいとはかぎらない。",
+      "romaji": "Takai mono ga itsumo yoi to wa kagiranai.",
+      "zh": "贵的东西不一定总是好的。"
+    }
+  },
+  {
+    "id": "g_n3_006",
+    "level": "N3",
+    "pattern": "〜に違いない",
+    "connection": "普通形（な形容词・名词去だ）＋に違いない",
+    "meaning": "一定……；肯定……",
+    "example": {
+      "jp": "電気がついているから、彼は部屋にいるに違いない。",
+      "kana": "でんきがついているから、かれはへやにいるにちがいない。",
+      "romaji": "Denki ga tsuite iru kara, kare wa heya ni iru ni chigainai.",
+      "zh": "灯亮着，他肯定在房间里。"
+    }
+  },
+  {
+    "id": "g_n3_007",
+    "level": "N3",
+    "pattern": "〜に決まっている",
+    "connection": "普通形（な形容词・名词去だ）＋に決まっている",
+    "meaning": "一定……；肯定……",
+    "example": {
+      "jp": "そんなことを言ったら、怒るに決まっている。",
+      "kana": "そんなことをいったら、おこるにきまっている。",
+      "romaji": "Sonna koto wo ittara, okoru ni kimatte iru.",
+      "zh": "要是说那种话，肯定会生气的。"
+    }
+  },
+  {
+    "id": "g_n3_008",
+    "level": "N3",
+    "pattern": "〜おそれがある",
+    "connection": "动词辞书形・名词の＋おそれがある",
+    "meaning": "恐怕……；有……的危险",
+    "example": {
+      "jp": "台風で川の水が増えるおそれがある。",
+      "kana": "たいふうでかわのみずがふえるおそれがある。",
+      "romaji": "Taifuu de kawa no mizu ga fueru osore ga aru.",
+      "zh": "受台风影响，河水有上涨的危险。"
+    }
+  },
+  {
+    "id": "g_n3_009",
+    "level": "N3",
+    "pattern": "〜ことはない",
+    "connection": "动词辞书形＋ことはない",
+    "meaning": "没必要……；不必……",
+    "example": {
+      "jp": "私が手伝うから、心配することはないよ。",
+      "kana": "わたしがてつだうから、しんぱいすることはないよ。",
+      "romaji": "Watashi ga tetsudau kara, shinpai suru koto wa nai yo.",
+      "zh": "我会帮忙的，没必要担心。"
+    }
+  },
+  {
+    "id": "g_n3_010",
+    "level": "N3",
+    "pattern": "〜ないことはない",
+    "connection": "动词ない形（去ない）・い形容词くない・な形容词/名词ではない＋ないことはない",
+    "meaning": "并非不……；也不是不……",
+    "example": {
+      "jp": "辛い料理も食べられないことはない。",
+      "kana": "からいりょうりもたべられないことはない。",
+      "romaji": "Karai ryouri mo taberarenai koto wa nai.",
+      "zh": "辣的菜也不是不能吃。"
+    }
+  },
+  {
+    "id": "g_n3_011",
+    "level": "N3",
+    "pattern": "〜ないわけにはいかない",
+    "connection": "动词ない形＋わけにはいかない",
+    "meaning": "不得不……；不能不……",
+    "example": {
+      "jp": "上司の命令なので、引き受けないわけにはいかない。",
+      "kana": "じょうしのめいれいなので、ひきうけないわけにはいかない。",
+      "romaji": "Joushi no meirei nanode, hikiukenai wake ni wa ikanai.",
+      "zh": "因为是上司的命令，不得不接下。"
+    }
+  },
+  {
+    "id": "g_n3_012",
+    "level": "N3",
+    "pattern": "〜ずにはいられない",
+    "connection": "动词ない形（去ない）＋ずにはいられない（する→せずにはいられない）",
+    "meaning": "忍不住……；情不自禁……",
+    "example": {
+      "jp": "その映画を見ると、泣かずにはいられない。",
+      "kana": "そのえいがをみると、なかずにはいられない。",
+      "romaji": "Sono eiga wo miru to, nakazu ni wa irarenai.",
+      "zh": "一看那部电影就忍不住流泪。"
+    }
+  },
+  {
+    "id": "g_n3_013",
+    "level": "N3",
+    "pattern": "〜ざるを得ない",
+    "connection": "动词ない形（去ない）＋ざるを得ない（する→せざるを得ない）",
+    "meaning": "不得不……；只得……",
+    "example": {
+      "jp": "雨があまりにも強いので、試合を中止せざるを得ない。",
+      "kana": "あめがあまりにもつよいので、しあいをちゅうしせざるをえない。",
+      "romaji": "Ame ga amari ni mo tsuyoi node, shiai wo chuushi sezaru wo enai.",
+      "zh": "雨下得太大，不得不中止比赛。"
+    }
+  },
+  {
+    "id": "g_n3_014",
+    "level": "N3",
+    "pattern": "〜しかない",
+    "connection": "动词辞书形＋しかない",
+    "meaning": "只好……；只能……",
+    "example": {
+      "jp": "終電を逃したから、歩いて帰るしかない。",
+      "kana": "しゅうでんをのがしたから、あるいてかえるしかない。",
+      "romaji": "Shuuden wo nogashita kara, aruite kaeru shika nai.",
+      "zh": "错过了末班车，只好走回去了。"
+    }
+  },
+  {
+    "id": "g_n3_015",
+    "level": "N3",
+    "pattern": "〜ほかない",
+    "connection": "动词辞书形＋ほかない",
+    "meaning": "只好……；别无选择只能……",
+    "example": {
+      "jp": "直す方法がわからないので、新しく買うほかない。",
+      "kana": "なおすほうほうがわからないので、あたらしくかうほかない。",
+      "romaji": "Naosu houhou ga wakaranai node, atarashiku kau hoka nai.",
+      "zh": "不知道怎么修，只好买个新的。"
+    }
+  },
+  {
+    "id": "g_n3_016",
+    "level": "N3",
+    "pattern": "〜べきだ",
+    "connection": "动词辞书形（する→する/す）＋べきだ",
+    "meaning": "应该……；应当……",
+    "example": {
+      "jp": "約束したことは最後まで守るべきだ。",
+      "kana": "やくそくしたことはさいごまでまもるべきだ。",
+      "romaji": "Yakusoku shita koto wa saigo made mamoru beki da.",
+      "zh": "答应过的事情应该坚持遵守到底。"
+    }
+  },
+  {
+    "id": "g_n3_017",
+    "level": "N3",
+    "pattern": "〜べきではない",
+    "connection": "动词辞书形（する→する/す）＋べきではない",
+    "meaning": "不应该……；不应当……",
+    "example": {
+      "jp": "人の悪口を言うべきではない。",
+      "kana": "ひとのわるぐちをいうべきではない。",
+      "romaji": "Hito no waruguchi wo iu beki de wa nai.",
+      "zh": "不应该说别人的坏话。"
+    }
+  },
+  {
+    "id": "g_n3_018",
+    "level": "N3",
+    "pattern": "〜ものだ",
+    "connection": "普通形（な形容词な）＋ものだ",
+    "meaning": "本来就……；真是……；过去常常……",
+    "example": {
+      "jp": "時間がたつのは本当に早いものだ。",
+      "kana": "じかんがたつのはほんとうにはやいものだ。",
+      "romaji": "Jikan ga tatsu no wa hontou ni hayai mono da.",
+      "zh": "时间过得真是快啊。"
+    }
+  },
+  {
+    "id": "g_n3_019",
+    "level": "N3",
+    "pattern": "〜ものではない",
+    "connection": "动词辞书形＋ものではない",
+    "meaning": "不应该……；不能……",
+    "example": {
+      "jp": "親に向かってそんな口をきくものではない。",
+      "kana": "おやにむかってそんなくちをきくものではない。",
+      "romaji": "Oya ni mukatte sonna kuchi wo kiku mono de wa nai.",
+      "zh": "不应该那样跟父母顶嘴。"
+    }
+  },
+  {
+    "id": "g_n3_020",
+    "level": "N3",
+    "pattern": "〜ことになっている",
+    "connection": "动词辞书形/ない形＋ことになっている",
+    "meaning": "规定……；按计划……",
+    "example": {
+      "jp": "この図書館では本を一週間借りられることになっている。",
+      "kana": "このとしょかんではほんをいっしゅうかんかりられることになっている。",
+      "romaji": "Kono toshokan de wa hon wo isshuukan karirareru koto ni natte iru.",
+      "zh": "这家图书馆规定书可以借一周。"
+    }
+  },
+  {
+    "id": "g_n3_021",
+    "level": "N3",
+    "pattern": "〜ことになった",
+    "connection": "动词辞书形/ない形＋ことになった",
+    "meaning": "决定了……（客观决定）",
+    "example": {
+      "jp": "来月から大阪支店へ転勤することになった。",
+      "kana": "らいげつからおおさかしてんへてんきんすることになった。",
+      "romaji": "Raigetsu kara Oosaka shiten e tenkin suru koto ni natta.",
+      "zh": "决定下个月调到大阪分公司工作。"
+    }
+  },
+  {
+    "id": "g_n3_022",
+    "level": "N3",
+    "pattern": "〜ことにしている",
+    "connection": "动词辞书形/ない形＋ことにしている",
+    "meaning": "一直坚持……（习惯）",
+    "example": {
+      "jp": "健康のために毎朝三十分歩くことにしている。",
+      "kana": "けんこうのためにまいあささんじゅっぷんあるくことにしている。",
+      "romaji": "Kenkou no tame ni maiasa sanjuppun aruku koto ni shite iru.",
+      "zh": "为了健康，我每天早上都坚持走三十分钟。"
+    }
+  },
+  {
+    "id": "g_n3_023",
+    "level": "N3",
+    "pattern": "〜ことにした",
+    "connection": "动词辞书形/ない形＋ことにした",
+    "meaning": "决定……（主观决定）",
+    "example": {
+      "jp": "今年の夏休みは北海道へ旅行することにした。",
+      "kana": "ことしのなつやすみはほっかいどうへりょこうすることにした。",
+      "romaji": "Kotoshi no natsuyasumi wa Hokkaidou e ryokou suru koto ni shita.",
+      "zh": "今年暑假我决定去北海道旅游。"
+    }
+  },
+  {
+    "id": "g_n3_024",
+    "level": "N3",
+    "pattern": "〜ふりをする",
+    "connection": "普通形・な形容词な・名词の＋ふりをする",
+    "meaning": "假装……；装作……",
+    "example": {
+      "jp": "彼は寝ているふりをしていた。",
+      "kana": "かれはねているふりをしていた。",
+      "romaji": "Kare wa nete iru furi wo shite ita.",
+      "zh": "他当时在装睡。"
+    }
+  },
+  {
+    "id": "g_n3_025",
+    "level": "N3",
+    "pattern": "〜傾向がある",
+    "connection": "动词辞书形・名词の＋傾向がある",
+    "meaning": "有……的倾向",
+    "example": {
+      "jp": "最近は夜遅くまで起きている人が増える傾向がある。",
+      "kana": "さいきんはよるおそくまでおきているひとがふえるけいこうがある。",
+      "romaji": "Saikin wa yoru osoku made okite iru hito ga fueru keikou ga aru.",
+      "zh": "最近熬夜到很晚的人有增加的倾向。"
+    }
+  },
+  {
+    "id": "g_n3_026",
+    "level": "N3",
+    "pattern": "〜見込みだ",
+    "connection": "动词辞书形・名词の＋見込みだ",
+    "meaning": "预计……；有望……",
+    "example": {
+      "jp": "工事は来週の金曜日に終わる見込みだ。",
+      "kana": "こうじはらいしゅうのきんようびにおわるみこみだ。",
+      "romaji": "Kouji wa raishuu no kinyoubi ni owaru mikomi da.",
+      "zh": "工程预计下周五完工。"
+    }
+  },
+  {
+    "id": "g_n3_027",
+    "level": "N3",
+    "pattern": "〜疑いがある",
+    "connection": "普通形（な形容词な・名词の）＋疑いがある",
+    "meaning": "有……的嫌疑；怀疑……",
+    "example": {
+      "jp": "彼にはお金を盗んだ疑いがある。",
+      "kana": "かれにはおかねをぬすんだうたがいがある。",
+      "romaji": "Kare ni wa okane wo nusunda utagai ga aru.",
+      "zh": "他有偷钱的嫌疑。"
+    }
+  },
+  {
+    "id": "g_n3_028",
+    "level": "N3",
+    "pattern": "〜可能性がある",
+    "connection": "普通形（な形容词な・名词の）＋可能性がある",
+    "meaning": "有……的可能性",
+    "example": {
+      "jp": "明日は午後から雪が降る可能性がある。",
+      "kana": "あしたはごごからゆきがふるかのうせいがある。",
+      "romaji": "Ashita wa gogo kara yuki ga furu kanousei ga aru.",
+      "zh": "明天下午有可能下雪。"
+    }
+  },
+  {
+    "id": "g_n3_029",
+    "level": "N3",
+    "pattern": "〜甲斐がある",
+    "connection": "动词た形・动词ます形・名词の＋甲斐がある",
+    "meaning": "有……的价值；值得……",
+    "example": {
+      "jp": "毎日練習した甲斐があって、試合に勝った。",
+      "kana": "まいにちれんしゅうしたかいがあって、しあいにかった。",
+      "romaji": "Mainichi renshuu shita kai ga atte, shiai ni katta.",
+      "zh": "每天练习没有白费，赢得了比赛。"
+    }
+  },
+  {
+    "id": "g_n3_030",
+    "level": "N3",
+    "pattern": "〜甲斐がない",
+    "connection": "动词た形・动词ます形・名词の＋甲斐がない",
+    "meaning": "白费……；没有……的价值",
+    "example": {
+      "jp": "せっかく作ったのに食べてくれないので、作った甲斐がない。",
+      "kana": "せっかくつくったのにたべてくれないので、つくったかいがない。",
+      "romaji": "Sekkaku tsukutta noni tabete kurenai node, tsukutta kai ga nai.",
+      "zh": "好不容易做了却不吃，真是白做了。"
+    }
+  },
+  {
+    "id": "g_n3_031",
+    "level": "N3",
+    "pattern": "〜価値がある",
+    "connection": "动词辞书形・名词の＋価値がある",
+    "meaning": "有……的价值；值得……",
+    "example": {
+      "jp": "この美術館は一度行ってみる価値がある。",
+      "kana": "このびじゅつかんはいちどいってみるかちがある。",
+      "romaji": "Kono bijutsukan wa ichido itte miru kachi ga aru.",
+      "zh": "这座美术馆值得去一次。"
+    }
+  },
+  {
+    "id": "g_n3_032",
+    "level": "N3",
+    "pattern": "〜がちだ",
+    "connection": "动词ます形・名词＋がちだ",
+    "meaning": "容易……；往往……（多用于消极）",
+    "example": {
+      "jp": "冬は風邪をひきがちなので気をつけよう。",
+      "kana": "ふゆはかぜをひきがちなのできをつけよう。",
+      "romaji": "Fuyu wa kaze wo hikigachi nanode ki wo tsukeyou.",
+      "zh": "冬天容易感冒，要注意身体。"
+    }
+  },
+  {
+    "id": "g_n3_033",
+    "level": "N3",
+    "pattern": "〜気味",
+    "connection": "动词ます形・名词＋気味",
+    "meaning": "稍微有点……；略微……",
+    "example": {
+      "jp": "昨日から少し風邪気味で、喉が痛い。",
+      "kana": "きのうからすこしかぜぎみで、のどがいたい。",
+      "romaji": "Kinou kara sukoshi kazegimi de, nodo ga itai.",
+      "zh": "从昨天起有点感冒，喉咙痛。"
+    }
+  },
+  {
+    "id": "g_n3_034",
+    "level": "N3",
+    "pattern": "〜っぽい",
+    "connection": "动词ます形・い形容词去い・名词＋っぽい",
+    "meaning": "像……似的；容易……；带……颜色",
+    "example": {
+      "jp": "彼は最近忘れっぽくなった気がする。",
+      "kana": "かれはさいきんわすれっぽくなったきがする。",
+      "romaji": "Kare wa saikin wasureppoku natta ki ga suru.",
+      "zh": "感觉他最近变得很健忘。"
+    }
+  },
+  {
+    "id": "g_n3_035",
+    "level": "N3",
+    "pattern": "〜だらけ",
+    "connection": "名词＋だらけ",
+    "meaning": "满是……；全是……（多用于消极）",
+    "example": {
+      "jp": "雨の中を走ったので、靴が泥だらけになった。",
+      "kana": "あめのなかをはしったので、くつがどろだらけになった。",
+      "romaji": "Ame no naka wo hashitta node, kutsu ga dorodarake ni natta.",
+      "zh": "在雨中跑了一通，鞋子满是泥巴。"
+    }
+  },
+  {
+    "id": "g_n3_036",
+    "level": "N3",
+    "pattern": "〜まみれ",
+    "connection": "名词＋まみれ",
+    "meaning": "沾满……；满身都是……",
+    "example": {
+      "jp": "練習の後、選手たちは汗まみれだった。",
+      "kana": "れんしゅうのあと、せんしゅたちはあせまみれだった。",
+      "romaji": "Renshuu no ato, senshutachi wa asemamire datta.",
+      "zh": "训练结束后，选手们满身是汗。"
+    }
+  },
+  {
+    "id": "g_n3_037",
+    "level": "N3",
+    "pattern": "〜ずくめ",
+    "connection": "名词＋ずくめ",
+    "meaning": "全是……；清一色……",
+    "example": {
+      "jp": "今日はいいことずくめで本当に嬉しい。",
+      "kana": "きょうはいいことずくめでほんとうにうれしい。",
+      "romaji": "Kyou wa ii koto zukume de hontou ni ureshii.",
+      "zh": "今天好事连连，真是太开心了。"
+    }
+  },
+  {
+    "id": "g_n3_038",
+    "level": "N3",
+    "pattern": "〜向け",
+    "connection": "名词＋向け（の・に・だ）",
+    "meaning": "面向……的；针对……设计的",
+    "example": {
+      "jp": "これは子ども向けに書かれた分かりやすい本だ。",
+      "kana": "これはこどもむけにかかれたわかりやすいほんだ。",
+      "romaji": "Kore wa kodomomuke ni kakareta wakariyasui hon da.",
+      "zh": "这是一本面向儿童写的通俗易懂的书。"
+    }
+  },
+  {
+    "id": "g_n3_039",
+    "level": "N3",
+    "pattern": "〜向き",
+    "connection": "名词＋向き（の・に・だ）",
+    "meaning": "适合……的",
+    "example": {
+      "jp": "この部屋は一人暮らし向きで、ちょうどいい広さだ。",
+      "kana": "このへやはひとりぐらしむきで、ちょうどいいひろさだ。",
+      "romaji": "Kono heya wa hitorigurashimuki de, choudo ii hirosa da.",
+      "zh": "这个房间适合独居，大小刚刚好。"
+    }
+  },
+  {
+    "id": "g_n3_040",
+    "level": "N3",
+    "pattern": "〜かのようだ",
+    "connection": "普通形（な形容词な/である・名词の/である）＋かのようだ",
+    "meaning": "仿佛……似的；宛如……一样",
+    "example": {
+      "jp": "彼はすべてを知っているかのように話した。",
+      "kana": "かれはすべてをしっているかのようにはなした。",
+      "romaji": "Kare wa subete wo shitte iru ka no you ni hanashita.",
+      "zh": "他说话的样子仿佛什么都知道似的。"
+    }
+  },
+  {
+    "id": "g_n3_041",
+    "level": "N3",
+    "pattern": "〜どころではない",
+    "connection": "动词辞书形・名词＋どころではない",
+    "meaning": "哪能……；不是……的时候",
+    "example": {
+      "jp": "仕事が忙しくて、旅行どころではない。",
+      "kana": "しごとがいそがしくて、りょこうどころではない。",
+      "romaji": "Shigoto ga isogashikute, ryokou dokoro de wa nai.",
+      "zh": "工作太忙了，哪有工夫去旅游。"
+    }
+  },
+  {
+    "id": "g_n3_042",
+    "level": "N3",
+    "pattern": "〜どころか",
+    "connection": "普通形（な形容词/名词去だ）＋どころか",
+    "meaning": "岂止……；别说……甚至……",
+    "example": {
+      "jp": "漢字どころか、ひらがなもまだ読めない。",
+      "kana": "かんじどころか、ひらがなもまだよめない。",
+      "romaji": "Kanji dokoro ka, hiragana mo mada yomenai.",
+      "zh": "别说汉字了，连平假名都还不会读。"
+    }
+  },
+  {
+    "id": "g_n3_043",
+    "level": "N3",
+    "pattern": "〜ばかりか",
+    "connection": "普通形（な形容词な/である・名词である/去だ）＋ばかりか",
+    "meaning": "不仅……而且……",
+    "example": {
+      "jp": "彼は英語ばかりか、中国語も話せる。",
+      "kana": "かれはえいごばかりか、ちゅうごくごもはなせる。",
+      "romaji": "Kare wa eigo bakari ka, chuugokugo mo hanaseru.",
+      "zh": "他不仅会说英语，还会说中文。"
+    }
+  },
+  {
+    "id": "g_n3_044",
+    "level": "N3",
+    "pattern": "〜だけでなく",
+    "connection": "普通形（な形容词な・名词）＋だけでなく",
+    "meaning": "不仅……而且……",
+    "example": {
+      "jp": "この店は料理が美味しいだけでなく、値段も安い。",
+      "kana": "このみせはりょうりがおいしいだけでなく、ねだんもやすい。",
+      "romaji": "Kono mise wa ryouri ga oishii dake de naku, nedan mo yasui.",
+      "zh": "这家店不仅菜好吃，价格也便宜。"
+    }
+  },
+  {
+    "id": "g_n3_045",
+    "level": "N3",
+    "pattern": "〜はもちろん",
+    "connection": "名词＋はもちろん",
+    "meaning": "……自不必说，连……也……",
+    "example": {
+      "jp": "この町は夏はもちろん、冬も観光客が多い。",
+      "kana": "このまちはなつはもちろん、ふゆもかんこうきゃくがおおい。",
+      "romaji": "Kono machi wa natsu wa mochiron, fuyu mo kankoukyaku ga ooi.",
+      "zh": "这座城市夏天自不必说，冬天游客也很多。"
+    }
+  },
+  {
+    "id": "g_n3_046",
+    "level": "N3",
+    "pattern": "〜に限らず",
+    "connection": "名词＋に限らず",
+    "meaning": "不仅限于……；无论……都……",
+    "example": {
+      "jp": "このアニメは子どもに限らず、大人にも人気がある。",
+      "kana": "このあにめはこどもにかぎらず、おとなにもにんきがある。",
+      "romaji": "Kono anime wa kodomo ni kagirazu, otona ni mo ninki ga aru.",
+      "zh": "这部动画不仅受孩子欢迎，在大人中也很有人气。"
+    }
+  },
+  {
+    "id": "g_n3_047",
+    "level": "N3",
+    "pattern": "〜に対して",
+    "connection": "名词＋に対して",
+    "meaning": "对……；与……相对",
+    "example": {
+      "jp": "お客様に対して丁寧な言葉を使わなければならない。",
+      "kana": "おきゃくさまにたいしてていねいなことばをつかわなければならない。",
+      "romaji": "Okyakusama ni taishite teinei na kotoba wo tsukawanakereba naranai.",
+      "zh": "对客人必须使用礼貌的语言。"
+    }
+  },
+  {
+    "id": "g_n3_048",
+    "level": "N3",
+    "pattern": "〜に比べて",
+    "connection": "名词＋に比べて",
+    "meaning": "与……相比",
+    "example": {
+      "jp": "去年に比べて、今年の冬はずいぶん暖かい。",
+      "kana": "きょねんにくらべて、ことしのふゆはずいぶんあたたかい。",
+      "romaji": "Kyonen ni kurabete, kotoshi no fuyu wa zuibun atatakai.",
+      "zh": "和去年相比，今年冬天暖和多了。"
+    }
+  },
+  {
+    "id": "g_n3_049",
+    "level": "N3",
+    "pattern": "〜反面",
+    "connection": "普通形（な形容词な/である・名词の/である）＋反面",
+    "meaning": "另一方面……（相反性质）",
+    "example": {
+      "jp": "便利な反面、プライバシーの問題もある。",
+      "kana": "べんりなはんめん、ぷらいばしーのもんだいもある。",
+      "romaji": "Benri na hanmen, puraibashii no mondai mo aru.",
+      "zh": "在方便的同时，也存在隐私问题。"
+    }
+  },
+  {
+    "id": "g_n3_050",
+    "level": "N3",
+    "pattern": "〜一方で",
+    "connection": "普通形（な形容词な/である・名词の/である）＋一方で",
+    "meaning": "一方面……另一方面……",
+    "example": {
+      "jp": "都会の生活は楽しい一方で、ストレスも多い。",
+      "kana": "とかいのせいかつはたのしいいっぽうで、すとれすもおおい。",
+      "romaji": "Tokai no seikatsu wa tanoshii ippou de, sutoresu mo ooi.",
+      "zh": "都市生活虽然有趣，但压力也很大。"
+    }
+  },
+  {
+    "id": "g_n3_051",
+    "level": "N3",
+    "pattern": "〜わりに",
+    "connection": "普通形（な形容词な・名词の）＋わりに",
+    "meaning": "虽然……但是……（与预期不符）",
+    "example": {
+      "jp": "このレストランは値段が安いわりに、味がとてもいい。",
+      "kana": "このれすとらんはねだんがやすいわりに、あじがとてもいい。",
+      "romaji": "Kono resutoran wa nedan ga yasui wari ni, aji ga totemo ii.",
+      "zh": "这家餐厅虽然价格便宜，味道却非常好。"
+    }
+  },
+  {
+    "id": "g_n3_052",
+    "level": "N3",
+    "pattern": "〜くせに",
+    "connection": "普通形（な形容词な・名词の）＋くせに",
+    "meaning": "明明……却……（带责备/不满）",
+    "example": {
+      "jp": "自分は何もしないくせに、文句ばかり言う。",
+      "kana": "じぶんはなにもしないくせに、もんくばかりいう。",
+      "romaji": "Jibun wa nani mo shinai kuse ni, monku bakari iu.",
+      "zh": "自己明明什么都不做，却光会发牢骚。"
+    }
+  },
+  {
+    "id": "g_n3_053",
+    "level": "N3",
+    "pattern": "〜にもかかわらず",
+    "connection": "普通形（な形容词・名词去だ）＋にもかかわらず",
+    "meaning": "尽管……却……；不顾……",
+    "example": {
+      "jp": "大雨が降っているにもかかわらず、試合は行われた。",
+      "kana": "おおあめがふっているにもかかわらず、しあいはおこなわれた。",
+      "romaji": "Ooame ga futte iru ni mo kakawarazu, shiai wa okonawareta.",
+      "zh": "尽管下着大雨，比赛还是照常举行了。"
+    }
+  },
+  {
+    "id": "g_n3_054",
+    "level": "N3",
+    "pattern": "〜としても",
+    "connection": "普通形（な形容词・名词去だ）＋としても",
+    "meaning": "即使……也……；就算……也……",
+    "example": {
+      "jp": "今から急いで行ったとしても、間に合わないだろう。",
+      "kana": "いまからいそいでいったとしても、まにあわないだろう。",
+      "romaji": "Ima kara isoide itta to shite mo, maniawanai darou.",
+      "zh": "就算现在赶紧去，恐怕也来不及了吧。"
+    }
+  },
+  {
+    "id": "g_n3_055",
+    "level": "N3",
+    "pattern": "〜たとえ〜ても",
+    "connection": "たとえ＋动词/形容词て形＋も（名词/な形容词＋でも）",
+    "meaning": "即使……也……；哪怕……也……",
+    "example": {
+      "jp": "たとえ失敗しても、あきらめないで頑張りたい。",
+      "kana": "たとえしっぱいしても、あきらめないでがんばりたい。",
+      "romaji": "Tatoe shippai shite mo, akiramenaide ganbaritai.",
+      "zh": "即使失败了，我也想不放弃继续努力。"
+    }
+  },
+  {
+    "id": "g_n3_056",
+    "level": "N3",
+    "pattern": "〜さえ〜ば",
+    "connection": "名词＋さえ＋假定形 / 动词ます形＋さえすれば",
+    "meaning": "只要……就……",
+    "example": {
+      "jp": "お金さえあれば幸せになれるわけではない。",
+      "kana": "おかねさえあればしあわせになれるわけではない。",
+      "romaji": "Okane sae areba shiawase ni nareru wake de wa nai.",
+      "zh": "并不是只要有钱就能幸福。"
+    }
+  },
+  {
+    "id": "g_n3_057",
+    "level": "N3",
+    "pattern": "〜さえ",
+    "connection": "名词＋さえ（も）",
+    "meaning": "连……都……（举出极端例子）",
+    "example": {
+      "jp": "忙しくて、昼ご飯を食べる時間さえない。",
+      "kana": "いそがしくて、ひるごはんをたべるじかんさえない。",
+      "romaji": "Isogashikute, hirugohan wo taberu jikan sae nai.",
+      "zh": "忙得连吃午饭的时间都没有。"
+    }
+  },
+  {
+    "id": "g_n3_058",
+    "level": "N3",
+    "pattern": "〜こそ",
+    "connection": "名词＋こそ",
+    "meaning": "正是……；才是……（强调）",
+    "example": {
+      "jp": "今度こそ試験に合格してみせる。",
+      "kana": "こんどこそしけんにごうかくしてみせる。",
+      "romaji": "Kondo koso shiken ni goukaku shite miseru.",
+      "zh": "这次我一定要通过考试。"
+    }
+  },
+  {
+    "id": "g_n3_059",
+    "level": "N3",
+    "pattern": "〜ほど〜ない",
+    "connection": "名词/动词辞书形＋ほど〜ない",
+    "meaning": "没有比……更……的",
+    "example": {
+      "jp": "健康ほど大切なものはない。",
+      "kana": "けんこうほどたいせつなものはない。",
+      "romaji": "Kenkou hodo taisetsu na mono wa nai.",
+      "zh": "没有什么比健康更重要的东西。"
+    }
+  },
+  {
+    "id": "g_n3_060",
+    "level": "N3",
+    "pattern": "〜くらいなら",
+    "connection": "动词辞书形＋くらいなら",
+    "meaning": "与其……还不如……",
+    "example": {
+      "jp": "あんな高い店で買うくらいなら、自分で作るよ。",
+      "kana": "あんなたかいみせでかうくらいなら、じぶんでつくるよ。",
+      "romaji": "Anna takai mise de kau kurai nara, jibun de tsukuru yo.",
+      "zh": "与其在那么贵的店买，还不如自己做呢。"
+    }
+  },
+  {
+    "id": "g_n3_061",
+    "level": "N3",
+    "pattern": "〜ばかりに",
+    "connection": "普通形（な形容词な・名词である）＋ばかりに",
+    "meaning": "正因为……（导致不好结果）",
+    "example": {
+      "jp": "嘘をついたばかりに、友達の信頼を失った。",
+      "kana": "うそをついたばかりに、ともだちのしんらいをうしなった。",
+      "romaji": "Uso wo tsuita bakari ni, tomodachi no shinrai wo ushinatta.",
+      "zh": "就因为撒了谎，失去了朋友的信任。"
+    }
+  },
+  {
+    "id": "g_n3_062",
+    "level": "N3",
+    "pattern": "〜せいで",
+    "connection": "普通形（な形容词な・名词の）＋せいで",
+    "meaning": "都怪……；因为……（消极原因）",
+    "example": {
+      "jp": "寝坊したせいで、電車に乗り遅れた。",
+      "kana": "ねぼうしたせいで、でんしゃにのりおくれた。",
+      "romaji": "Nebou shita sei de, densha ni noriokureta.",
+      "zh": "因为睡过头了，没赶上电车。"
+    }
+  },
+  {
+    "id": "g_n3_063",
+    "level": "N3",
+    "pattern": "〜おかげで",
+    "connection": "普通形（な形容词な・名词の）＋おかげで",
+    "meaning": "多亏了……；托……的福",
+    "example": {
+      "jp": "先生のおかげで、日本語が上手になりました。",
+      "kana": "せんせいのおかげで、にほんごがじょうずになりました。",
+      "romaji": "Sensei no okage de, nihongo ga jouzu ni narimashita.",
+      "zh": "多亏了老师，我的日语变好了。"
+    }
+  },
+  {
+    "id": "g_n3_064",
+    "level": "N3",
+    "pattern": "〜ため（原因）",
+    "connection": "普通形（な形容词な・名词の）＋ため（に）",
+    "meaning": "因为……；由于……（较正式）",
+    "example": {
+      "jp": "雪のため、飛行機が遅れている。",
+      "kana": "ゆきのため、ひこうきがおくれている。",
+      "romaji": "Yuki no tame, hikouki ga okurete iru.",
+      "zh": "因为下雪，飞机晚点了。"
+    }
+  },
+  {
+    "id": "g_n3_065",
+    "level": "N3",
+    "pattern": "〜によって",
+    "connection": "名词＋によって",
+    "meaning": "由于……；通过……；因……而异",
+    "example": {
+      "jp": "習慣は国によって大きく異なる。",
+      "kana": "しゅうかんはくにによっておおきくことなる。",
+      "romaji": "Shuukan wa kuni ni yotte ookiku kotonaru.",
+      "zh": "习惯因国家不同而有很大差异。"
+    }
+  },
+  {
+    "id": "g_n3_066",
+    "level": "N3",
+    "pattern": "〜によると",
+    "connection": "名词＋によると",
+    "meaning": "根据……；据……说",
+    "example": {
+      "jp": "天気予報によると、明日は晴れるそうだ。",
+      "kana": "てんきよほうによると、あしたははれるそうだ。",
+      "romaji": "Tenkiyohou ni yoru to, ashita wa hareru sou da.",
+      "zh": "据天气预报说，明天会放晴。"
+    }
+  },
+  {
+    "id": "g_n3_067",
+    "level": "N3",
+    "pattern": "〜をもとに",
+    "connection": "名词＋をもとに（して）",
+    "meaning": "以……为基础；根据……",
+    "example": {
+      "jp": "この映画は実話をもとに作られている。",
+      "kana": "このえいがはじつわをもとにつくられている。",
+      "romaji": "Kono eiga wa jitsuwa wo moto ni tsukurarete iru.",
+      "zh": "这部电影是根据真实故事改编的。"
+    }
+  },
+  {
+    "id": "g_n3_068",
+    "level": "N3",
+    "pattern": "〜に基づいて",
+    "connection": "名词＋に基づいて",
+    "meaning": "基于……；依据……",
+    "example": {
+      "jp": "調査の結果に基づいて、新しい計画を立てた。",
+      "kana": "ちょうさのけっかにもとづいて、あたらしいけいかくをたてた。",
+      "romaji": "Chousa no kekka ni motozuite, atarashii keikaku wo tateta.",
+      "zh": "根据调查结果制定了新计划。"
+    }
+  },
+  {
+    "id": "g_n3_069",
+    "level": "N3",
+    "pattern": "〜に従って",
+    "connection": "动词辞书形・名词＋に従って",
+    "meaning": "随着……；按照……",
+    "example": {
+      "jp": "年を取るに従って、体力が落ちてきた。",
+      "kana": "としをとるにしたがって、たいりょくがおちてきた。",
+      "romaji": "Toshi wo toru ni shitagatte, tairyoku ga ochite kita.",
+      "zh": "随着年龄增长，体力下降了。"
+    }
+  },
+  {
+    "id": "g_n3_070",
+    "level": "N3",
+    "pattern": "〜につれて",
+    "connection": "动词辞书形・名词＋につれて",
+    "meaning": "随着……（单向变化）",
+    "example": {
+      "jp": "春が近づくにつれて、だんだん暖かくなってきた。",
+      "kana": "はるがちかづくにつれて、だんだんあたたかくなってきた。",
+      "romaji": "Haru ga chikazuku ni tsurete, dandan atatakaku natte kita.",
+      "zh": "随着春天的临近，天气渐渐暖和起来。"
+    }
+  },
+  {
+    "id": "g_n3_071",
+    "level": "N3",
+    "pattern": "〜に伴って",
+    "connection": "动词辞书形・名词＋に伴って",
+    "meaning": "伴随着……；随着……",
+    "example": {
+      "jp": "人口の増加に伴って、住宅が不足している。",
+      "kana": "じんこうのぞうかにともなって、じゅうたくがふそくしている。",
+      "romaji": "Jinkou no zouka ni tomonatte, juutaku ga fusoku shite iru.",
+      "zh": "随着人口增加，住房出现了短缺。"
+    }
+  },
+  {
+    "id": "g_n3_072",
+    "level": "N3",
+    "pattern": "〜とともに",
+    "connection": "动词辞书形・名词＋とともに",
+    "meaning": "和……一起；随着……",
+    "example": {
+      "jp": "家族とともに楽しい週末を過ごした。",
+      "kana": "かぞくとともにたのしいしゅうまつをすごした。",
+      "romaji": "Kazoku to tomo ni tanoshii shuumatsu wo sugoshita.",
+      "zh": "和家人一起度过了愉快的周末。"
+    }
+  },
+  {
+    "id": "g_n3_073",
+    "level": "N3",
+    "pattern": "〜に関して",
+    "connection": "名词＋に関して（は・も・の）",
+    "meaning": "关于……；有关……",
+    "example": {
+      "jp": "この事件に関して詳しいことはまだ分からない。",
+      "kana": "このじけんにかんしてくわしいことはまだわからない。",
+      "romaji": "Kono jiken ni kanshite kuwashii koto wa mada wakaranai.",
+      "zh": "关于这起事件，详细情况还不清楚。"
+    }
+  },
+  {
+    "id": "g_n3_074",
+    "level": "N3",
+    "pattern": "〜をめぐって",
+    "connection": "名词＋をめぐって",
+    "meaning": "围绕着……（争论/讨论）",
+    "example": {
+      "jp": "新しい駅の建設をめぐって議論が続いている。",
+      "kana": "あたらしいえきのけんせつをめぐってぎろんがつづいている。",
+      "romaji": "Atarashii eki no kensetsu wo megutte giron ga tsuzuite iru.",
+      "zh": "围绕新车站的建设，讨论仍在继续。"
+    }
+  },
+  {
+    "id": "g_n3_075",
+    "level": "N3",
+    "pattern": "〜について",
+    "connection": "名词＋について",
+    "meaning": "关于……；就……",
+    "example": {
+      "jp": "日本の文化についてレポートを書いている。",
+      "kana": "にほんのぶんかについてれぽーとをかいている。",
+      "romaji": "Nihon no bunka ni tsuite repooto wo kaite iru.",
+      "zh": "我正在写一篇关于日本文化的报告。"
+    }
+  },
+  {
+    "id": "g_n3_076",
+    "level": "N3",
+    "pattern": "〜にかけては",
+    "connection": "名词＋にかけては",
+    "meaning": "在……方面（无人能及）",
+    "example": {
+      "jp": "料理の腕にかけては、母にかなう人はいない。",
+      "kana": "りょうりのうでにかけては、ははにかなうひとはいない。",
+      "romaji": "Ryouri no ude ni kakete wa, haha ni kanau hito wa inai.",
+      "zh": "在厨艺方面，没人能比得上妈妈。"
+    }
+  },
+  {
+    "id": "g_n3_077",
+    "level": "N3",
+    "pattern": "〜において",
+    "connection": "名词＋において（は・も・の）",
+    "meaning": "在……（时间/地点/领域，书面语）",
+    "example": {
+      "jp": "開会式は市民ホールにおいて行われる。",
+      "kana": "かいかいしきはしみんほーるにおいておこなわれる。",
+      "romaji": "Kaikaishiki wa shimin hooru ni oite okonawareru.",
+      "zh": "开幕式将在市民礼堂举行。"
+    }
+  },
+  {
+    "id": "g_n3_078",
+    "level": "N3",
+    "pattern": "〜として",
+    "connection": "名词＋として",
+    "meaning": "作为……（身份/立场）",
+    "example": {
+      "jp": "彼は留学生として日本へ来た。",
+      "kana": "かれはりゅうがくせいとしてにほんへきた。",
+      "romaji": "Kare wa ryuugakusei to shite Nihon e kita.",
+      "zh": "他作为留学生来到了日本。"
+    }
+  },
+  {
+    "id": "g_n3_079",
+    "level": "N3",
+    "pattern": "〜にとって",
+    "connection": "名词＋にとって",
+    "meaning": "对……来说",
+    "example": {
+      "jp": "私にとって、家族が一番大切な存在だ。",
+      "kana": "わたしにとって、かぞくがいちばんたいせつなそんざいだ。",
+      "romaji": "Watashi ni totte, kazoku ga ichiban taisetsu na sonzai da.",
+      "zh": "对我来说，家人是最重要的存在。"
+    }
+  },
+  {
+    "id": "g_n3_080",
+    "level": "N3",
+    "pattern": "〜を通して",
+    "connection": "名词＋を通して",
+    "meaning": "通过……；贯穿……（期间）",
+    "example": {
+      "jp": "インターネットを通して世界中の人とつながれる。",
+      "kana": "いんたーねっとをとおしてせかいじゅうのひととつながれる。",
+      "romaji": "Intaanetto wo tooshite sekaijuu no hito to tsunagareru.",
+      "zh": "通过互联网可以和全世界的人联系。"
+    }
+  },
+  {
+    "id": "g_n3_081",
+    "level": "N3",
+    "pattern": "〜を中心に",
+    "connection": "名词＋を中心に（して）",
+    "meaning": "以……为中心",
+    "example": {
+      "jp": "駅前を中心に新しい店がたくさんできた。",
+      "kana": "えきまえをちゅうしんにあたらしいみせがたくさんできた。",
+      "romaji": "Ekimae wo chuushin ni atarashii mise ga takusan dekita.",
+      "zh": "以车站前为中心开了许多新店。"
+    }
+  },
+  {
+    "id": "g_n3_082",
+    "level": "N3",
+    "pattern": "〜をはじめ",
+    "connection": "名词＋をはじめ（として）",
+    "meaning": "以……为首；以……为代表",
+    "example": {
+      "jp": "東京をはじめ、日本の大都市はどこも人が多い。",
+      "kana": "とうきょうをはじめ、にほんのだいとしはどこもひとがおおい。",
+      "romaji": "Toukyou wo hajime, Nihon no daitoshi wa doko mo hito ga ooi.",
+      "zh": "以东京为首，日本的大城市到处都是人。"
+    }
+  },
+  {
+    "id": "g_n3_083",
+    "level": "N3",
+    "pattern": "〜をきっかけに",
+    "connection": "名词＋をきっかけに（して）",
+    "meaning": "以……为契机",
+    "example": {
+      "jp": "アニメを見たことをきっかけに、日本語を学び始めた。",
+      "kana": "あにめをみたことをきっかけに、にほんごをまなびはじめた。",
+      "romaji": "Anime wo mita koto wo kikkake ni, nihongo wo manabihajimeta.",
+      "zh": "以看动画为契机，我开始学习日语。"
+    }
+  },
+  {
+    "id": "g_n3_084",
+    "level": "N3",
+    "pattern": "〜を込めて",
+    "connection": "名词＋を込めて",
+    "meaning": "饱含着……；怀着……",
+    "example": {
+      "jp": "感謝の気持ちを込めて、母に花を贈った。",
+      "kana": "かんしゃのきもちをこめて、ははにはなをおくった。",
+      "romaji": "Kansha no kimochi wo komete, haha ni hana wo okutta.",
+      "zh": "怀着感激的心情，我送了妈妈一束花。"
+    }
+  },
+  {
+    "id": "g_n3_085",
+    "level": "N3",
+    "pattern": "〜抜きで",
+    "connection": "名词＋抜きで",
+    "meaning": "省去……；不加……",
+    "example": {
+      "jp": "時間がなかったので、朝ご飯抜きで家を出た。",
+      "kana": "じかんがなかったので、あさごはんぬきでいえをでた。",
+      "romaji": "Jikan ga nakatta node, asagohan nuki de ie wo deta.",
+      "zh": "因为没时间，没吃早饭就出门了。"
+    }
+  },
+  {
+    "id": "g_n3_086",
+    "level": "N3",
+    "pattern": "〜代わりに",
+    "connection": "动词普通形・名词の＋代わりに",
+    "meaning": "代替……；作为……的报答；虽然……但是……",
+    "example": {
+      "jp": "今日は母の代わりに私が晩ご飯を作った。",
+      "kana": "きょうはははのかわりにわたしがばんごはんをつくった。",
+      "romaji": "Kyou wa haha no kawari ni watashi ga bangohan wo tsukutta.",
+      "zh": "今天我代替妈妈做了晚饭。"
+    }
+  },
+  {
+    "id": "g_n3_087",
+    "level": "N3",
+    "pattern": "〜ついでに",
+    "connection": "动词辞书形/た形・名词の＋ついでに",
+    "meaning": "顺便……",
+    "example": {
+      "jp": "銀行へ行くついでに、郵便局にも寄ってきた。",
+      "kana": "ぎんこうへいくついでに、ゆうびんきょくにもよってきた。",
+      "romaji": "Ginkou e iku tsuide ni, yuubinkyoku ni mo yotte kita.",
+      "zh": "去银行的时候，顺便也去了邮局。"
+    }
+  },
+  {
+    "id": "g_n3_088",
+    "level": "N3",
+    "pattern": "〜たびに",
+    "connection": "动词辞书形・名词の＋たびに",
+    "meaning": "每当……就……",
+    "example": {
+      "jp": "この曲を聴くたびに、高校時代を思い出す。",
+      "kana": "このきょくをきくたびに、こうこうじだいをおもいだす。",
+      "romaji": "Kono kyoku wo kiku tabi ni, koukou jidai wo omoidasu.",
+      "zh": "每当听到这首歌，就会想起高中时代。"
+    }
+  },
+  {
+    "id": "g_n3_089",
+    "level": "N3",
+    "pattern": "〜最中に",
+    "connection": "动词ている形・名词の＋最中に",
+    "meaning": "正在……的时候（突然发生某事）",
+    "example": {
+      "jp": "食事をしている最中に、電話がかかってきた。",
+      "kana": "しょくじをしているさいちゅうに、でんわがかかってきた。",
+      "romaji": "Shokuji wo shite iru saichuu ni, denwa ga kakatte kita.",
+      "zh": "正在吃饭的时候，来了电话。"
+    }
+  },
+  {
+    "id": "g_n3_090",
+    "level": "N3",
+    "pattern": "〜うちに",
+    "connection": "动词辞书形/ない形/ている形・い形容词・な形容词な・名词の＋うちに",
+    "meaning": "趁着……；在……的过程中",
+    "example": {
+      "jp": "温かいうちに、どうぞ召し上がってください。",
+      "kana": "あたたかいうちに、どうぞめしあがってください。",
+      "romaji": "Atatakai uchi ni, douzo meshiagatte kudasai.",
+      "zh": "请趁热吃吧。"
+    }
+  },
+  {
+    "id": "g_n3_091",
+    "level": "N3",
+    "pattern": "〜途中に",
+    "connection": "动词辞书形・名词の＋途中に",
+    "meaning": "在……的途中",
+    "example": {
+      "jp": "学校へ行く途中に、友達に会った。",
+      "kana": "がっこうへいくとちゅうに、ともだちにあった。",
+      "romaji": "Gakkou e iku tochuu ni, tomodachi ni atta.",
+      "zh": "在去学校的路上遇到了朋友。"
+    }
+  },
+  {
+    "id": "g_n3_092",
+    "level": "N3",
+    "pattern": "〜たとたん",
+    "connection": "动词た形＋とたん（に）",
+    "meaning": "刚一……就……（瞬间）",
+    "example": {
+      "jp": "家を出たとたん、急に雨が降り出した。",
+      "kana": "いえをでたとたん、きゅうにあめがふりだした。",
+      "romaji": "Ie wo deta totan, kyuu ni ame ga furidashita.",
+      "zh": "刚一出家门，突然下起了雨。"
+    }
+  },
+  {
+    "id": "g_n3_093",
+    "level": "N3",
+    "pattern": "〜たばかり",
+    "connection": "动词た形＋ばかり",
+    "meaning": "刚刚……（主观觉得没多久）",
+    "example": {
+      "jp": "日本に来たばかりなので、まだ道が分からない。",
+      "kana": "にほんにきたばかりなので、まだみちがわからない。",
+      "romaji": "Nihon ni kita bakari nanode, mada michi ga wakaranai.",
+      "zh": "刚来日本不久，还不认路。"
+    }
+  },
+  {
+    "id": "g_n3_094",
+    "level": "N3",
+    "pattern": "〜きり",
+    "connection": "动词た形＋きり",
+    "meaning": "自从……之后就一直没……",
+    "example": {
+      "jp": "彼は部屋に入ったきり、一度も出てこない。",
+      "kana": "かれはへやにはいったきり、いちどもでてこない。",
+      "romaji": "Kare wa heya ni haitta kiri, ichido mo dete konai.",
+      "zh": "他进了房间之后，就再也没出来过。"
+    }
+  },
+  {
+    "id": "g_n3_095",
+    "level": "N3",
+    "pattern": "〜っぱなし",
+    "connection": "动词ます形＋っぱなし",
+    "meaning": "一直……放着不管",
+    "example": {
+      "jp": "電気をつけっぱなしで寝てしまった。",
+      "kana": "でんきをつけっぱなしでねてしまった。",
+      "romaji": "Denki wo tsukeppanashi de nete shimatta.",
+      "zh": "没关灯就睡着了。"
+    }
+  },
+  {
+    "id": "g_n3_096",
+    "level": "N3",
+    "pattern": "〜かける",
+    "connection": "动词ます形＋かける",
+    "meaning": "刚要做……；做了一半；快要……",
+    "example": {
+      "jp": "食べかけたリンゴを机の上に置いた。",
+      "kana": "たべかけたりんごをつくえのうえにおいた。",
+      "romaji": "Tabekaketa ringo wo tsukue no ue ni oita.",
+      "zh": "把吃了一半的苹果放在了桌子上。"
+    }
+  },
+  {
+    "id": "g_n3_097",
+    "level": "N3",
+    "pattern": "〜きる",
+    "connection": "动词ます形＋きる",
+    "meaning": "完全……；……完；……透",
+    "example": {
+      "jp": "長い小説を一週間で読みきった。",
+      "kana": "ながいしょうせつをいっしゅうかんでよみきった。",
+      "romaji": "Nagai shousetsu wo isshuukan de yomikitta.",
+      "zh": "一周内把长篇小说读完了。"
+    }
+  },
+  {
+    "id": "g_n3_098",
+    "level": "N3",
+    "pattern": "〜抜く",
+    "connection": "动词ます形＋抜く",
+    "meaning": "坚持到最后……；彻底……",
+    "example": {
+      "jp": "どんなに苦しくても、最後まで走り抜いた。",
+      "kana": "どんなにくるしくても、さいごまではしりぬいた。",
+      "romaji": "Donna ni kurushikute mo, saigo made hashirinuita.",
+      "zh": "无论多么痛苦，还是坚持跑到了终点。"
+    }
+  },
+  {
+    "id": "g_n3_099",
+    "level": "N3",
+    "pattern": "〜得る",
+    "connection": "动词ます形＋得る（うる・える）",
+    "meaning": "有可能……；能够……",
+    "example": {
+      "jp": "そんなミスは誰にでも起こり得ることだ。",
+      "kana": "そんなみすはだれにでもおこりうることだ。",
+      "romaji": "Sonna misu wa dare ni demo okoriuru koto da.",
+      "zh": "那种失误在任何人身上都有可能发生。"
+    }
+  },
+  {
+    "id": "g_n3_100",
+    "level": "N3",
+    "pattern": "〜がたい",
+    "connection": "动词ます形＋がたい",
+    "meaning": "难以……；很难……",
+    "example": {
+      "jp": "彼がそんなことをするとは信じがたい。",
+      "kana": "かれがそんなことをするとはしんじがたい。",
+      "romaji": "Kare ga sonna koto wo suru to wa shinjigatai.",
+      "zh": "真难以相信他会做出那种事。"
+    }
+  },
+  {
+    "id": "g_n3_101",
+    "level": "N3",
+    "pattern": "〜てたまらない",
+    "connection": "动词/形容词て形＋たまらない",
+    "meaning": "……得受不了；非常……",
+    "example": {
+      "jp": "故郷の家族に会いたくてたまらない。",
+      "kana": "こきょうのかぞくにあいたくてたまらない。",
+      "romaji": "Kokyou no kazoku ni aitakute tamaranai.",
+      "zh": "想见家乡的家人想得不得了。"
+    }
+  },
+  {
+    "id": "g_n3_102",
+    "level": "N3",
+    "pattern": "〜てしょうがない",
+    "connection": "动词/形容词て形＋しょうがない",
+    "meaning": "……得不得了；非常……",
+    "example": {
+      "jp": "明日の結果が気になってしょうがない。",
+      "kana": "あしたのけっかがきになってしょうがない。",
+      "romaji": "Ashita no kekka ga ki ni natte shou ga nai.",
+      "zh": "在意明天的结果在意得不得了。"
+    }
+  },
+  {
+    "id": "g_n3_103",
+    "level": "N3",
+    "pattern": "〜てならない",
+    "connection": "动词/形容词て形＋ならない",
+    "meaning": "非常……；禁不住……（自然涌起的情感）",
+    "example": {
+      "jp": "留学する妹のことが心配でならない。",
+      "kana": "りゅうがくするいもうとのことがしんぱいでならない。",
+      "romaji": "Ryuugaku suru imouto no koto ga shinpai de naranai.",
+      "zh": "非常担心要去留学的妹妹。"
+    }
+  },
+  {
+    "id": "g_n3_104",
+    "level": "N3",
+    "pattern": "〜てはいられない",
+    "connection": "动词て形＋はいられない",
+    "meaning": "不能一直……；坐不住了",
+    "example": {
+      "jp": "締め切りが近いので、のんびりしてはいられない。",
+      "kana": "しめきりがちかいので、のんびりしてはいられない。",
+      "romaji": "Shimekiri ga chikai node, nonbiri shite wa irarenai.",
+      "zh": "截止日期快到了，不能再悠闲下去了。"
+    }
+  },
+  {
+    "id": "g_n3_105",
+    "level": "N3",
+    "pattern": "〜てこそ",
+    "connection": "动词て形＋こそ",
+    "meaning": "只有……才……",
+    "example": {
+      "jp": "自分で経験してみてこそ、その難しさが分かる。",
+      "kana": "じぶんでけいけんしてみてこそ、そのむずかしさがわかる。",
+      "romaji": "Jibun de keiken shite mite koso, sono muzukashisa ga wakaru.",
+      "zh": "只有自己亲身经历过，才能明白其中的困难。"
+    }
+  },
+  {
+    "id": "g_n3_106",
+    "level": "N3",
+    "pattern": "〜てはじめて",
+    "connection": "动词て形＋はじめて",
+    "meaning": "……之后才第一次……",
+    "example": {
+      "jp": "病気になってはじめて、健康の大切さに気づいた。",
+      "kana": "びょうきになってはじめて、けんこうのたいせつさにきづいた。",
+      "romaji": "Byouki ni natte hajimete, kenkou no taisetsusa ni kizuita.",
+      "zh": "生病之后才第一次意识到健康的重要性。"
+    }
+  },
+  {
+    "id": "g_n3_107",
+    "level": "N3",
+    "pattern": "〜て以来",
+    "connection": "动词て形＋以来",
+    "meaning": "自从……以来",
+    "example": {
+      "jp": "卒業して以来、彼とは一度も会っていない。",
+      "kana": "そつぎょうしていらい、かれとはいちどもあっていない。",
+      "romaji": "Sotsugyou shite irai, kare to wa ichido mo atte inai.",
+      "zh": "毕业以来，我一次也没见过他。"
+    }
+  },
+  {
+    "id": "g_n3_108",
+    "level": "N3",
+    "pattern": "〜てからというもの",
+    "connection": "动词て形＋からというもの",
+    "meaning": "自从……之后（状态明显改变）",
+    "example": {
+      "jp": "子どもが生まれてからというもの、生活がすっかり変わった。",
+      "kana": "こどもがうまれてからというもの、せいかつがすっかりかわった。",
+      "romaji": "Kodomo ga umarete kara to iu mono, seikatsu ga sukkari kawatta.",
+      "zh": "自从孩子出生以后，生活彻底改变了。"
+    }
+  },
+  {
+    "id": "g_n3_109",
+    "level": "N3",
+    "pattern": "〜てまで",
+    "connection": "动词て形＋まで",
+    "meaning": "甚至……地；不惜……也要……",
+    "example": {
+      "jp": "無理をしてまで、その仕事を続ける必要はない。",
+      "kana": "むりをしてまで、そのしごとをつづけるひつようはない。",
+      "romaji": "Muri wo shite made, sono shigoto wo tsuzukeru hitsuyou wa nai.",
+      "zh": "没必要勉强自己去继续做那份工作。"
+    }
+  },
+  {
+    "id": "g_n3_110",
+    "level": "N3",
+    "pattern": "〜てばかりはいられない",
+    "connection": "动词て形＋ばかりはいられない",
+    "meaning": "不能老是……",
+    "example": {
+      "jp": "いつまでも遊んでばかりはいられない。",
+      "kana": "いつまでもあそんでばかりはいられない。",
+      "romaji": "Itsumademo asonde bakari wa irarenai.",
+      "zh": "不能一直光顾着玩了。"
+    }
+  },
+  {
+    "id": "g_n3_111",
+    "level": "N3",
+    "pattern": "〜て済む",
+    "connection": "动词て形＋済む",
+    "meaning": "只要……就能了事/解决",
+    "example": {
+      "jp": "謝って済む問題ではない。",
+      "kana": "あやまってすむもんだいではない。",
+      "romaji": "Ayamatte sumu mondai de wa nai.",
+      "zh": "这不是道个歉就能解决的问题。"
+    }
+  },
+  {
+    "id": "g_n3_112",
+    "level": "N3",
+    "pattern": "〜てみせる",
+    "connection": "动词て形＋みせる",
+    "meaning": "做给……看；一定要做到……",
+    "example": {
+      "jp": "今度こそ立派にやり遂げてみせる。",
+      "kana": "こんどこそりっぱにやりとげてみせる。",
+      "romaji": "Kondo koso rippa ni yaritogete miseru.",
+      "zh": "这次我一定要出色地完成给你看。"
+    }
+  },
+  {
+    "id": "g_n3_113",
+    "level": "N3",
+    "pattern": "〜ておいて",
+    "connection": "动词て形＋おいて",
+    "meaning": "先做好……却……；明明……却……",
+    "example": {
+      "jp": "自分で約束しておいて、忘れてしまったのか。",
+      "kana": "じぶんでやくそくしておいて、わすれてしまったのか。",
+      "romaji": "Jibun de yakusoku shite oite, wasurete shimatta no ka.",
+      "zh": "明明是自己答应的，居然忘了吗。"
+    }
+  },
+  {
+    "id": "g_n3_114",
+    "level": "N3",
+    "pattern": "〜てくれないか",
+    "connection": "动词て形＋くれないか",
+    "meaning": "能不能帮我……（请求）",
+    "example": {
+      "jp": "ちょっとこの荷物を持ってくれないか。",
+      "kana": "ちょっとこのにもつをもってくれないか。",
+      "romaji": "Chotto kono nimotsu wo motte kurenai ka.",
+      "zh": "能不能帮我拿一下这个行李？"
+    }
+  },
+  {
+    "id": "g_n3_115",
+    "level": "N3",
+    "pattern": "〜ことから",
+    "connection": "普通形（な形容词な・名词である）＋ことから",
+    "meaning": "因为……；从……这一点来看",
+    "example": {
+      "jp": "形が星に似ていることから、この名前がついた。",
+      "kana": "かたちがほしににていることから、このなまえがついた。",
+      "romaji": "Katachi ga hoshi ni nite iru koto kara, kono namae ga tsuita.",
+      "zh": "因为形状像星星，所以起了这个名字。"
+    }
+  },
+  {
+    "id": "g_n3_116",
+    "level": "N3",
+    "pattern": "〜ことだ",
+    "connection": "动词辞书形/ない形＋ことだ",
+    "meaning": "应该……；最好……（建议/忠告）",
+    "example": {
+      "jp": "上手になりたければ、毎日練習することだ。",
+      "kana": "じょうずになりたければ、まいにちれんしゅうすることだ。",
+      "romaji": "Jouzu ni naritakereba, mainichi renshuu suru koto da.",
+      "zh": "如果想变熟练，最好每天练习。"
+    }
+  },
+  {
+    "id": "g_n3_117",
+    "level": "N3",
+    "pattern": "〜ものか",
+    "connection": "普通形（な形容词な・名词な）＋ものか",
+    "meaning": "怎么会……；绝不……（强烈否定）",
+    "example": {
+      "jp": "あんな失礼な店には二度と行くものか。",
+      "kana": "あんなしつれいなみせにはにどといくものか。",
+      "romaji": "Anna shitsurei na mise ni wa nidoto iku mono ka.",
+      "zh": "那种没礼貌的店我绝不再去第二次。"
+    }
+  },
+  {
+    "id": "g_n3_118",
+    "level": "N3",
+    "pattern": "〜ものの",
+    "connection": "普通形（な形容词な・名词である）＋ものの",
+    "meaning": "虽然……但是……",
+    "example": {
+      "jp": "薬を飲んだものの、熱はなかなか下がらない。",
+      "kana": "くすりをのんだものの、ねつはなかなかさがらない。",
+      "romaji": "Kusuri wo nonda mono no, netsu wa nakanaka sagaranai.",
+      "zh": "虽然吃了药，但烧一直退不下来。"
+    }
+  },
+  {
+    "id": "g_n3_119",
+    "level": "N3",
+    "pattern": "〜わけだ",
+    "connection": "普通形（な形容词な・名词の/である）＋わけだ",
+    "meaning": "难怪……；也就是说……",
+    "example": {
+      "jp": "十年も住んでいたなら、日本語が上手なわけだ。",
+      "kana": "じゅうねんもすんでいたなら、にほんごがじょうずなわけだ。",
+      "romaji": "Juunen mo sunde ita nara, nihongo ga jouzu na wake da.",
+      "zh": "住了十年了，难怪日语这么好。"
+    }
+  },
+  {
+    "id": "g_n3_120",
+    "level": "N3",
+    "pattern": "〜ばかりだ",
+    "connection": "动词辞书形＋ばかりだ",
+    "meaning": "越来越……；一味地……（多用于消极趋势）",
+    "example": {
+      "jp": "物価は上がるばかりで、生活が苦しくなった。",
+      "kana": "ぶっかはあがるばかりで、せいかつがくるしくなった。",
+      "romaji": "Bukka wa agaru bakari de, seikatsu ga kurushiku natta.",
+      "zh": "物价一味上涨，生活变得困难起来。"
+    }
+  }
+]
