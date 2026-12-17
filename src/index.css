@@ -1193,3 +1193,29 @@ body,
   color: var(--text-muted);
   margin-top: 2px;
 }
+
+.speech-notice-bar {
+  background: var(--duo-gold-soft);
+  border-bottom: 2px solid var(--duo-gold);
+  color: #7c5200;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  line-height: 1.4;
+  flex-shrink: 0;
+}
+
+.speech-notice-close {
+  border: none;
+  background: transparent;
+  color: #7c5200;
+  font-weight: 900;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 2px 4px;
+  flex-shrink: 0;
+}

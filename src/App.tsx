@@ -12,6 +12,7 @@ import {
   recordWordAnswer,
 } from './utils/scheduler';
 import { buildSplashSummary } from './utils/splash';
+import { subscribeSpeechNotice } from './utils/speech';
 import {
   getTodayString,
   loadCurrentUsername,
@@ -32,6 +33,7 @@ export const App: React.FC = () => {
   const [hydrating, setHydrating] = useState<boolean>(() => !loadCurrentUsername());
   const [showSplash, setShowSplash] = useState<boolean>(() => Boolean(loadCurrentUsername()));
   const [activeTab, setActiveTab] = useState<AppTab>('words');
+  const [speechNotice, setSpeechNotice] = useState<string | null>(null);
   const [phoneFrameMode, setPhoneFrameMode] = useState<boolean>(true);
   const [clockText, setClockText] = useState<string>(() => {
     const d = new Date();
@@ -58,6 +60,10 @@ export const App: React.FC = () => {
       cancelled = true;
     };
   }, [username]);
+
+  useEffect(() => {
+    return subscribeSpeechNotice((msg) => setSpeechNotice(msg));
+  }, []);
 
   useEffect(() => {
     const timer = window.setInterval(() => {
@@ -197,7 +203,7 @@ export const App: React.FC = () => {
         <div className="stage-toolbar">
           <span className="stage-toolbar-badge">
             <span className="stage-toolbar-dot" />
-            Android 手机本地模拟 · V1.2
+            Android 手机本地模拟 · V1.3
           </span>
           <div style={{ display: 'flex', gap: 6 }}>
             <button
@@ -240,6 +246,19 @@ export const App: React.FC = () => {
                     </span>
                   </div>
                 </header>
+
+                {speechNotice && (
+                  <div className="speech-notice-bar">
+                    <span>{speechNotice}</span>
+                    <button
+                      className="speech-notice-close"
+                      onClick={() => setSpeechNotice(null)}
+                      aria-label="关闭提示"
+                    >
+                      ✕
+                    </button>
+                  </div>
+                )}
 
                 {activeTab === 'kana' && (
                   <KanaView
