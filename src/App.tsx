@@ -203,7 +203,7 @@ export const App: React.FC = () => {
         <div className="stage-toolbar">
           <span className="stage-toolbar-badge">
             <span className="stage-toolbar-dot" />
-            Android 手机本地模拟 · V1.3
+            Android 手机本地模拟 · V1.3.1
           </span>
           <div style={{ display: 'flex', gap: 6 }}>
             <button

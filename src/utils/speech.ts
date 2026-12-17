@@ -2,11 +2,12 @@ import { Capacitor, registerPlugin } from '@capacitor/core';
 
 interface NativeTtsSpeakResult {
   ok: boolean;
-  reason: string;
+  reason?: string;
 }
 
 interface NativeTtsPlugin {
   speak(options: { text: string; rate?: number }): Promise<NativeTtsSpeakResult>;
+  playUrl(options: { url: string }): Promise<NativeTtsSpeakResult>;
   stop(): Promise<void>;
 }
 
@@ -29,7 +30,20 @@ function emitNotice(message: string | null): void {
   }
 }
 
-function playOnlineFallback(text: string): Promise<boolean> {
+function isSentenceText(text: string): boolean {
+  return text.length > 8 || /[。、？！?!\s]/.test(text);
+}
+
+function buildFallbackUrls(text: string): string[] {
+  const encoded = encodeURIComponent(text);
+  const baiduUrl = `https://fanyi.baidu.com/gettts?lan=jp&text=${encoded}&spd=3&source=web`;
+  const youdaoUrl = `https://dict.youdao.com/dictvoice?audio=${encoded}&le=jap`;
+
+  // 整句例句优先用百度（有道 dictvoice 对整句返回 500）；单个单词/假名优先用有道高音质，百度兜底
+  return isSentenceText(text) ? [baiduUrl, youdaoUrl] : [youdaoUrl, baiduUrl];
+}
+
+function playHtmlAudioUrl(url: string): Promise<boolean> {
   if (typeof window === 'undefined' || typeof Audio === 'undefined') {
     return Promise.resolve(false);
   }
@@ -39,8 +53,6 @@ function playOnlineFallback(text: string): Promise<boolean> {
         activeAudio.pause();
         activeAudio = null;
       }
-      // 有道词典日语语音接口：国内网络直连可用，适合未安装本地日语语音包的安卓机兜底
-      const url = `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(text)}&le=jap`;
       const audio = new Audio(url);
       activeAudio = audio;
       audio.onended = () => {
@@ -60,6 +72,23 @@ function playOnlineFallback(text: string): Promise<boolean> {
       resolve(false);
     }
   });
+}
+
+async function playOnlineFallback(text: string, useNativePlayer: boolean): Promise<boolean> {
+  const urls = buildFallbackUrls(text);
+  for (const url of urls) {
+    if (useNativePlayer) {
+      try {
+        const res = await NativeTts.playUrl({ url });
+        if (res && res.ok) return true;
+      } catch {
+        // Continue to next URL or HTML audio fallback
+      }
+    }
+    const htmlOk = await playHtmlAudioUrl(url);
+    if (htmlOk) return true;
+  }
+  return false;
 }
 
 function speakWithWebSpeech(text: string, rate: number): boolean {
@@ -90,7 +119,8 @@ function speakWithWebSpeech(text: string, rate: number): boolean {
 /**
  * 3 级日语发声引擎：
  * 1. 安卓真机：优先调用原生 TextToSpeech（100% 离线、绕开 WebView 限制）；
- * 2. 若手机未安装系统日语语音包：有网时自动无缝兜底播放日语语音，无网时弹出设置引导；
+ * 2. 若手机未安装系统日语语音包：通过安卓原生 MediaPlayer 播放在线兜底音频
+ *    （单词优先有道、整句例句优先百度，无 Referer 拦截）；
  * 3. 桌面浏览器模拟：直接调用 Web SpeechSynthesis。
  */
 export function speakJapanese(text: string, rate = 0.9): boolean {
@@ -105,8 +135,7 @@ export function speakJapanese(text: string, rate = 0.9): boolean {
           emitNotice(null);
           return;
         }
-        // 原生 TTS 缺少日语语音包或不可用：先尝试联网兜底
-        const onlineOk = await playOnlineFallback(clean);
+        const onlineOk = await playOnlineFallback(clean, true);
         if (onlineOk) {
           emitNotice(null);
           return;
@@ -117,7 +146,7 @@ export function speakJapanese(text: string, rate = 0.9): boolean {
           emitNotice('当前设备语音引擎未就绪：请调大媒体音量，或在联网状态下重试。');
         }
       } catch {
-        const onlineOk = await playOnlineFallback(clean);
+        const onlineOk = await playOnlineFallback(clean, true);
         if (!onlineOk) {
           emitNotice('发音失败：请检查手机媒体音量或系统 TTS 语音引擎设置。');
         }
